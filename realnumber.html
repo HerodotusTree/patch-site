@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>The Real Number — What a Job Actually Pays You</title>
+<style>
+  :root{
+    --bg:#0c0d10; --card:#15171c; --card2:#1b1e25; --line:#2a2e38;
+    --gold:#d4a017; --gold2:#f0c040; --text:#ece9e2; --muted:#9a958a;
+    --red:#e05d4f; --green:#5db87a;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.45; padding:18px 14px 40px;}
+  .wrap{max-width:640px; margin:0 auto;}
+  header{text-align:center; padding:14px 6px 6px;}
+  .badge{display:inline-block; border:1px solid var(--gold); color:var(--gold2); border-radius:999px; padding:3px 12px; font-size:12px; letter-spacing:.14em; text-transform:uppercase;}
+  h1{font-size:32px; line-height:1.15; margin:14px 0 8px;}
+  h1 .gold{color:var(--gold2);}
+  .sub{color:var(--muted); font-size:15px; max-width:520px; margin:0 auto;}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-top:16px;}
+  .card h2{font-size:15px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold2); margin-bottom:4px;}
+  .card .hint{color:var(--muted); font-size:13px; margin-bottom:12px;}
+  label{display:block; font-size:13px; color:var(--muted); margin:10px 0 4px;}
+  input[type=text], input[type=number]{width:100%; background:var(--card2); border:1px solid var(--line); border-radius:9px; color:var(--text); font-size:16px; padding:10px 12px; outline:none;}
+  input:focus{border-color:var(--gold);}
+  .row{display:flex; align-items:center; gap:10px; padding:7px 0; border-bottom:1px solid #20232b;}
+  .row:last-child{border-bottom:none;}
+  .row .name{flex:1; font-size:15px;}
+  .row .money, .row .hrs{width:110px; flex:none;}
+  .row .money input, .row .hrs input{text-align:right;}
+  .big{background:linear-gradient(180deg,#191512,#12100c); border:1px solid var(--gold); border-radius:14px; padding:20px 16px; margin-top:16px; text-align:center;}
+  .big .lbl{font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted);}
+  .big .num{font-size:52px; font-weight:800; color:var(--gold2); line-height:1.1; margin:4px 0;}
+  .big .num.neg{color:var(--red);}
+  .stats{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:12px;}
+  .stat{background:var(--card2); border:1px solid var(--line); border-radius:10px; padding:10px 12px;}
+  .stat .k{font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.08em;}
+  .stat .v{font-size:20px; font-weight:700; margin-top:2px;}
+  .bar{height:12px; border-radius:6px; background:#26221a; overflow:hidden; margin-top:12px; display:flex;}
+  .bar .kept{background:var(--green); height:100%;}
+  .bar .gone{background:var(--red); height:100%; opacity:.75;}
+  .barlbl{display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-top:5px;}
+  button{background:var(--gold); color:#141310; border:none; border-radius:10px; font-size:15px; font-weight:700; padding:12px 16px; cursor:pointer; width:100%;}
+  button.ghost{background:transparent; color:var(--gold2); border:1px solid var(--gold);}
+  button:active{transform:translateY(1px);}
+  .btnrow{display:flex; gap:10px; margin-top:12px;}
+  .saved{margin-top:10px;}
+  .saved .job{display:flex; justify-content:space-between; align-items:center; background:var(--card2); border:1px solid var(--line); border-radius:9px; padding:9px 12px; margin-top:8px; font-size:14px;}
+  .saved .job .p{font-weight:700;}
+  .saved .job .del{background:none; color:var(--red); width:auto; padding:2px 6px; font-size:13px;}
+  .cta{background:var(--card); border:1px solid var(--gold); border-radius:14px; padding:20px 16px; margin-top:22px; text-align:center;}
+  .cta h2{font-size:20px; color:var(--text); text-transform:none; letter-spacing:0; margin-bottom:6px;}
+  .cta p{color:var(--muted); font-size:14px; margin-bottom:14px;}
+  footer{text-align:center; color:#5c594f; font-size:12px; margin-top:26px; line-height:1.7;}
+  .priv{color:var(--muted); font-size:12.5px; text-align:center; margin-top:10px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="badge">Private Demo</span>
+    <h1>The <span class="gold">Real Number</span></h1>
+    <p class="sub">A $1,000 invoice does <b>not</b> mean you made $1,000. Put in what a job really costs — every supply, every mile, every hour nobody sees — and this page shows you what you actually made.</p>
+    <p class="priv">Your numbers never leave this phone. Nothing is sent anywhere, nothing is stored online.</p>
+  </header>
+
+  <div class="card">
+    <h2>The Job</h2>
+    <label for="jobname">Job / client name</label>
+    <input type="text" id="jobname" placeholder="e.g. Saturday wedding, the Johnson party">
+    <label for="invoice">What you charged (the invoice)</label>
+    <input type="number" id="invoice" inputmode="decimal" placeholder="1000">
+    <div class="btnrow">
+      <button class="ghost" id="sampleBtn" type="button">Load a sample $1,000 job</button>
+      <button class="ghost" id="clearBtn" type="button">Clear</button>
+    </div>
+
+  </div>
+
+  <div class="card">
+    <h2>What The Job Cost You</h2>
+    <p class="hint">The money that comes out before you ever see a dime.</p>
+    <div id="costRows"></div>
+    <div class="row"><span class="name">Taxes (% of the invoice)</span><span class="money"><input type="number" id="taxpct" inputmode="decimal" placeholder="0"></span></div>
+  </div>
+
+  <div class="card">
+    <h2>The Hours Nobody Sees</h2>
+    <p class="hint">The work around the work. If you don't count it, you're paying it to yourself at $0 an hour.</p>
+    <div id="hourRows"></div>
+    <label for="rate">What is your time worth? ($ per hour)</label>
+    <input type="number" id="rate" inputmode="decimal" placeholder="25">
+  </div>
+
+  <div class="big">
+    <div class="lbl">What you actually made</div>
+    <div class="num" id="profit">$0</div>
+    <div class="bar"><div class="kept" id="barKept" style="width:0%"></div><div class="gone" id="barGone" style="width:0%"></div></div>
+    <div class="barlbl"><span id="keptLbl">You kept $0 of every dollar</span><span id="goneLbl"></span></div>
+    <div class="stats">
+      <div class="stat"><div class="k">Total costs</div><div class="v" id="stCosts">$0</div></div>
+      <div class="stat"><div class="k">Unseen hours</div><div class="v" id="stHours">0 hrs</div></div>
+      <div class="stat"><div class="k">Value of your hours</div><div class="v" id="stHourVal">$0</div></div>
+      <div class="stat"><div class="k">Your real hourly rate</div><div class="v" id="stEffRate">$0/hr</div></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Price The Next Job Right</h2>
+    <p class="hint">Same costs and hours as above. Tell it what you want to walk away with — it tells you what to quote.</p>
+    <label for="want">Profit you want to make on the job</label>
+    <input type="number" id="want" inputmode="decimal" placeholder="300">
+    <div class="stats" style="margin-top:12px;">
+      <div class="stat"><div class="k">Quote at least</div><div class="v" id="quoteOut">$0</div></div>
+      <div class="stat"><div class="k">Break-even price</div><div class="v" id="evenOut">$0</div></div>
+    </div>
+    <div class="btnrow">
+      <button id="saveBtn" type="button">Save this job</button>
+    </div>
+    <div class="saved" id="savedList"></div>
+  </div>
+
+  <div class="cta">
+    <h2>Now imagine this running the whole operation.</h2>
+    <p>Bookings, jobs, invoices — and the real number on every single one, in one spot, instead of five different services and a guess. This demo is free. If it fits how you work, tap below and say so.</p>
+    <a href="mailto:hero.ustree@gmail.com?subject=The%20Real%20Number%20%E2%80%94%20I%27m%20interested&body=I%20tried%20The%20Real%20Number%20demo.%20Something%20like%20this%20running%20my%20whole%20operation%20in%20one%20spot%20would%20work%20for%20me%20%E2%80%94%20let%27s%20talk." style="text-decoration:none;"><button type="button">This would work for me — let's talk</button></a>
+  </div>
+
+  <footer>
+    Built for one person, by hand. Not a public page.<br>
+    Patch! · Herodotus Tree LLC<br>
+    333: 1: 1:.01: 1: 1:.02:.03:
+  </footer>
+
+</div>
+<script>
+(function(){
+  var COSTS=[["Supplies","supplies"],["Employees / help","employees"],["Equipment","equipment"],["Insurance","insurance"],["Fuel","fuel"],["Maintenance","maintenance"]];
+  var HOURS=["Communicating","Planning","Shopping","Preparing","Loading","Unloading","Setting up","Breaking down","Cleaning up"];
+  var costRows=document.getElementById('costRows'), hourRows=document.getElementById('hourRows');
+  COSTS.forEach(function(c){var d=document.createElement('div');d.className='row';d.innerHTML='<span class="name">'+c[0]+'</span><span class="money"><input type="number" inputmode="decimal" placeholder="0" data-cost="'+c[1]+'"></span>';costRows.appendChild(d);});
+  HOURS.forEach(function(h,i){var d=document.createElement('div');d.className='row';d.innerHTML='<span class="name">'+h+'</span><span class="hrs"><input type="number" inputmode="decimal" placeholder="0" data-hours="'+i+'"></span>';hourRows.appendChild(d);});
+  function n(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+  function sum(sel){var t=0;document.querySelectorAll(sel).forEach(function(el){var v=parseFloat(el.value);if(!isNaN(v))t+=v;});return t;}
+  function money(v){var s=(v<0?'-$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');return s;}
+  function calc(){
+    var invoice=n('invoice'), fixed=sum('[data-cost]'), taxpct=n('taxpct');
+    var tax=invoice*taxpct/100, moneyCosts=fixed+tax;
+    var hours=sum('[data-hours]'), rate=n('rate'), hourVal=hours*rate;
+    var gross=invoice-moneyCosts, profit=gross-hourVal;
+    var eff=hours>0?gross/hours:0;
+    var num=document.getElementById('profit'); num.textContent=money(profit); num.className='num'+(profit<0?' neg':'');
+    var kept=invoice>0?Math.max(0,Math.min(100,profit/invoice*100)):0;
+    document.getElementById('barKept').style.width=kept+'%';
+    document.getElementById('barGone').style.width=(invoice>0?100-kept:0)+'%';
+    document.getElementById('keptLbl').textContent='You kept '+money(Math.max(profit,0))+' of the '+money(invoice)+' charged';
+    document.getElementById('goneLbl').textContent=invoice>0?money(invoice-Math.max(profit,0))+' went to the job':'';
+    document.getElementById('stCosts').textContent=money(moneyCosts);
+    document.getElementById('stHours').textContent=(Math.round(hours*100)/100)+' hrs';
+    document.getElementById('stHourVal').textContent=money(hourVal);
+    document.getElementById('stEffRate').textContent=money(eff)+'/hr';
+    var denom=1-taxpct/100;
+    var quote=denom>0?(fixed+hourVal+n('want'))/denom:0;
+    var even=denom>0?(fixed+hourVal)/denom:0;
+    document.getElementById('quoteOut').textContent=money(quote);
+    document.getElementById('evenOut').textContent=money(even);
+    return {name:document.getElementById('jobname').value||'Untitled job',invoice:invoice,profit:profit,hours:hours};
+  }
+  document.addEventListener('input',calc);
+  document.getElementById('sampleBtn').addEventListener('click',function(){
+    document.getElementById('jobname').value='Sample $1,000 job'; document.getElementById('invoice').value=1000;
+    var cv=[180,250,60,40,55,30]; document.querySelectorAll('[data-cost]').forEach(function(el,i){el.value=cv[i];});
+    document.getElementById('taxpct').value=8;
+    var hv=[1,1,0.5,1,0.5,0.5,1,0.5,0.5]; document.querySelectorAll('[data-hours]').forEach(function(el,i){el.value=hv[i];});
+    document.getElementById('rate').value=25; document.getElementById('want').value=300; calc();
+  });
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    document.querySelectorAll('input').forEach(function(el){el.value='';}); calc();
+  });
+  var KEY='realnumber_jobs';
+  function renderSaved(){
+    var list=[]; try{list=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
+    var box=document.getElementById('savedList'); box.innerHTML='';
+    list.forEach(function(j,i){var d=document.createElement('div');d.className='job';
+      d.innerHTML='<span>'+j.name+' &middot; '+j.hours+' hrs</span><span class="p">'+money(j.profit)+'</span>';
+      var b=document.createElement('button'); b.className='del'; b.type='button'; b.textContent='Remove';
+      b.addEventListener('click',function(){list.splice(i,1); localStorage.setItem(KEY,JSON.stringify(list)); renderSaved();});
+      d.appendChild(b); box.appendChild(d);});
+  }
+  document.getElementById('saveBtn').addEventListener('click',function(){
+    var j=calc(); var list=[]; try{list=JSON.parse(localStorage.getItem(KEY)||'[]');}catch(e){}
+    list.push(j); localStorage.setItem(KEY,JSON.stringify(list)); renderSaved();
+  });
+  calc(); renderSaved();
+})();
+</script>
+</body>
+</html>
