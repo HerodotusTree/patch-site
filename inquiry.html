@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>An Inquiry — Herodotus Tree</title>
+<style>
+  :root{
+    --ground:#0b0e13; --card:#12161f; --line:#2a2f3a;
+    --gold:#d4af37; --gold-dim:#9a7f2a; --ink:#e8e4d8; --muted:#8b8fa3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--ground);color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;
+    min-height:100vh;display:flex;flex-direction:column;align-items:center;
+    padding:48px 20px 40px;}
+  .mark{color:var(--gold);letter-spacing:.35em;font-size:12px;text-transform:uppercase;margin-bottom:14px}
+  h1{font-size:52px;font-weight:normal;color:var(--gold);text-align:center;line-height:1.05}
+  .sub{color:var(--muted);font-style:italic;text-align:center;margin:16px auto 8px;max-width:520px;font-size:17px;line-height:1.5}
+  .rule{width:64px;height:2px;background:var(--gold-dim);margin:26px auto}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:28px;max-width:620px;width:100%}
+  label{display:block;color:var(--gold);font-size:13px;letter-spacing:.18em;
+    text-transform:uppercase;margin:18px 0 8px}
+  label:first-child{margin-top:0}
+  textarea,input{width:100%;background:var(--ground);border:1px solid var(--line);
+    border-radius:6px;color:var(--ink);font-family:Georgia,serif;font-size:17px;
+    padding:12px 14px;outline:none}
+  textarea{min-height:130px;resize:vertical;line-height:1.5}
+  textarea:focus,input:focus{border-color:var(--gold-dim)}
+  button{margin-top:24px;width:100%;background:var(--gold);color:#141414;border:none;
+    border-radius:6px;padding:14px;font-family:Georgia,serif;font-size:18px;
+    letter-spacing:.06em;cursor:pointer}
+  button:hover{background:#e3c354}
+  .note{color:var(--muted);font-size:14px;line-height:1.55;margin-top:18px;text-align:center}
+  .sent{display:none;text-align:center;padding:12px 0 4px}
+  .sent .big{color:var(--gold);font-size:22px;margin-bottom:8px}
+  .sent p{color:var(--muted);font-size:15px;line-height:1.55}
+  footer{margin-top:auto;padding-top:44px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+  footer .sig{color:var(--gold-dim);letter-spacing:.12em}
+</style>
+</head>
+<body>
+  <div class="mark">Herodotus Tree LLC</div>
+  <h1>An Inquiry</h1>
+  <p class="sub">Ask in plain words, the way you would ask a person.<br>
+  Every inquiry is read by this house, and the answer comes back from this house.</p>
+  <div class="rule"></div>
+
+  <div class="card">
+    <form id="inq" onsubmit="return sendInquiry(event)">
+      <label for="q">Your inquiry</label>
+      <textarea id="q" required placeholder="Ask anything — a problem you're stuck on, a thing you need explained, a number you need run…"></textarea>
+      <label for="c">Where should the answer go?</label>
+      <input id="c" type="email" required placeholder="your@email.com">
+      <button type="submit">Send the inquiry</button>
+      <p class="note">Sending opens your email with the inquiry addressed to us — press send there, and it reaches the house. Nothing is stored on this page.</p>
+    </form>
+    <div class="sent" id="sent">
+      <div class="big">Your inquiry is on its way.</div>
+      <p>If your email app didn't open, write to us directly at<br>hero.ustree@gmail.com with your question.</p>
+    </div>
+  </div>
+
+  <footer>
+    <div>An Inquiry · Herodotus Tree LLC · Bedford, Texas</div>
+    <div class="sig">333: 1: 1:.01: 1: 1:.02:.03:</div>
+  </footer>
+
+<script>
+function sendInquiry(e){
+  e.preventDefault();
+  var q = document.getElementById('q').value.trim();
+  var c = document.getElementById('c').value.trim();
+  if(!q || !c) return false;
+  var subject = encodeURIComponent('An Inquiry — from the site');
+  var body = encodeURIComponent(q + '\n\n— Answer me at: ' + c);
+  window.location.href = 'mailto:hero.ustree@gmail.com?subject=' + subject + '&body=' + body;
+  document.getElementById('inq').style.display = 'none';
+  document.getElementById('sent').style.display = 'block';
+  return false;
+}
+</script>
+</body>
+</html>
