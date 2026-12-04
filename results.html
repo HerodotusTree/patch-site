@@ -80,6 +80,17 @@ h1 { font-size: 38px; } .hero { font-size: 58px; } .hero.unit { font-size: 27px;
 </div>
 <div class="bar"><div class="fill" style="width:100%"></div></div>
 <div class="barlabels"><div class="l">0</div><div class="c">100% of the shell consumed — remainder 0</div><div class="r">272,221</div></div>
+<div class="cardhead" style="margin-top:26px;"><div class="label teal">Whole-Field Re-Verification</div><div class="stamp">2026-12-03</div></div>
+<p class="cap">A separate, later event from the extraction audit above: on 2026-12-03 the whole field was re-verified end to end — every one of the 272,221 filed systems re-read and re-derived against the census. The accounting closes at remainder 0: 270,176 + 2,045 + 0 = 272,221.</p>
+<div class="rows">
+<div class="row"><div class="rlabel">Systems re-verified</div><div class="rvalue">272,221</div></div>
+<div class="row"><div class="rlabel">Verification time — whole field</div><div class="rvalue">2,249 s · 121.0 systems/s</div></div>
+<div class="row"><div class="rlabel">MATCH</div><div class="rvalue">270,176</div></div>
+<div class="row"><div class="rlabel">MISMATCH</div><div class="rvalue">2,045</div></div>
+<div class="row"><div class="rlabel">STOPPED</div><div class="rvalue">0</div></div>
+<div class="row"><div class="rlabel">Remainder</div><div class="rvalue">0</div></div>
+</div>
+<p class="cap"><b>The mismatch register, complete by cause.</b> <b>distance_ly — 1,991:</b> the filed values reproduce exactly under the short conversion constant 3.26156 against the full 3.2615638 — one rounding step low at boundaries. <b>distance_pc — 50:</b> confined to chunks 123 and 378. <b>bp_rp — 4</b> named one-offs, listed individually by row: 7,030; 145,775; 146,025; 146,275.</p>
 </div>
 <div class="card">
 <div class="cardhead"><div class="label teal">Hipparcos</div><div class="stamp">exact</div></div>
@@ -102,7 +113,7 @@ h1 { font-size: 38px; } .hero { font-size: 58px; } .hero.unit { font-size: 27px;
 </div>
 </div>
 <div class="card goldborder">
-<div class="cardhead"><div class="label gold">Euclid Q1</div><div class="stamp">certified PERFECT · 2026-11-29</div></div>
+<div class="cardhead"><div class="label gold">Euclid Q1</div><div class="stamp">certified PERFECT on data and ledger · 2026-11-29</div></div>
 <div class="hero gold">29,953,430</div>
 <p class="herosub">Sources, certified PERFECT on 2026-11-29.</p>
 <div class="rows">
@@ -156,7 +167,7 @@ h1 { font-size: 38px; } .hero { font-size: 58px; } .hero.unit { font-size: 27px;
 <a class="btn ghost" href="counterfactual.html">The Token Counterfactual</a>
 </div>
 <div class="card">
-<div class="cardhead"><div class="label grey">Standing State</div><div class="stamp">2026-11-29</div></div>
+<div class="cardhead"><div class="label grey">Standing State</div><div class="stamp">2026-12-03</div></div>
 <div class="rows">
 <div class="row"><div class="rlabel">Shell consumed</div><div class="rvalue">272,221 of 272,221</div></div>
 <div class="row"><div class="rlabel">Remaining</div><div class="rvalue">0</div></div>
