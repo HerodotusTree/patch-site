@@ -112,6 +112,8 @@
   .proof a:hover{border-color:var(--gold)}
   .proof .repo{font-family:"IBM Plex Mono",monospace; font-size:14px; color:var(--teal); word-break:break-all}
   .proof p{color:var(--muted); margin:8px 0 0}
+  .proof-note{margin:26px 0 0; color:var(--muted); font-size:16.5px; line-height:1.6; max-width:44em}
+  .proof-note a{color:var(--teal); font-weight:600; white-space:nowrap}
   /* Standard */
   .std{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:30px}
   @media (max-width:880px){ .std{grid-template-columns:1fr} }
@@ -136,7 +138,7 @@
       <a href="#proof">Proof</a>
       <a href="#how">How it works</a>
       <a href="#faq">Questions</a>
-      <a class="nav-cta" href="#start">Start — $250 diagnostic</a>
+      <a class="nav-cta" href="#start">Start — state your problem</a>
     </nav>
   </div>
 </header>
@@ -148,11 +150,11 @@
     <h1>Patch! — Software problems, fixed in place.</h1>
     <p>Your business runs on software and workarounds. When something breaks, bottlenecks, or was
     never built right in the first place, Patch! fixes it — <strong style="color:var(--on-navy)">custom-built
-    to your specifications, at a flat price agreed in writing before work begins.</strong></p>
+    to your specifications, priced individually and agreed in writing before work begins.</strong></p>
     <ul>
       <li>No hourly billing</li>
       <li>No surprise invoices</li>
-      <li>Balance due only when the fix passes</li>
+      <li>Pricing and terms agreed in writing first</li>
     </ul>
     <p style="margin-top:26px">This page is also the portfolio. Everything claimed below is work on
     record — built, tested, and verified. The proof is public where it can be.</p>
@@ -286,56 +288,43 @@
         with a door and a conservation law. The record is the exhibit; read it and judge.</p>
       </a>
     </div>
+    <p class="proof-note">Everything published there is free for an individual to use — take it, run it, build on it. The work of putting it to work is yours. If you'd rather we did it, or you're a business, reach out — <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a> — and pricing and terms are discussed individually.</p>
   </div>
 </section>
 
 <!-- ================= PRICING + HOW IT WORKS (existing copy, unchanged) ================= -->
-<!--
-  ⚠ RULING SPOT — TWO-TRACK CONFLICT (flagged for Damien, NOT resolved in this copy):
-  The pricing copy below is the LIVE model: $250 diagnostic up front, 50% deposit to begin,
-  balance on pass, no refund offered anywhere on the page.
-  Damien's ruled Patch! model is: submit → produce → trial → pay → hand over,
-  unwanted = full refund. That model contradicts the deposit-up-front copy in:
-    (1) the three pricing cards immediately below,
-    (2) "The Fix Sprint" card in How it works,
-    (3) the FAQ answers "What do I actually get for the $250 diagnostic?" and
-        "When is the balance for a fix due?".
-  When Damien rules which track the page carries, those four spots are the exact text that
-  changes. Until he rules, the live copy stands untouched.
--->
 <section id="how">
   <div class="wrap">
     <p class="kicker">How it works</p>
-    <h2>Three steps. Every price in writing, before the work.</h2>
+    <h2>Three steps. Price and terms in writing, before the work.</h2>
     <p class="lede">One conversation starts it. You talk, we listen, and the problem gets stated
     in your words — then we go to work.</p>
     <div class="cards">
       <div class="card">
-        <p class="tag">$250 flat · Credited to your fix</p>
+        <p class="tag">THE DIAGNOSTIC — FINDINGS IN WRITING</p>
         <p class="price">The Diagnostic</p>
         <p>You describe the problem in your own words. We study it, and you receive a written
         findings report — what's actually wrong, what a fix requires, and a stamped plan.</p>
         <ul>
           <li>Written findings report</li>
-          <li>Flat price for the fix, quoted up front</li>
+          <li>Price and terms for the fix, set for your situation</li>
           <li>A pass/fail acceptance test, agreed in writing</li>
-          <li>Full $250 credited if you sign within 30 days</li>
+          <li>Run on the tech you have, or a machine we bring in — your call, priced in</li>
         </ul>
       </div>
       <div class="card">
-        <p class="tag">$1,500–$3,500 · First-workflow sprints</p>
+        <p class="tag">THE FIX — BUILT TO YOUR SPEC</p>
         <p class="price">The Fix Sprint</p>
-        <p>Flat price, quoted before we start. We build to the spec you approved — and the
-        balance isn't due until the fix passes the acceptance test we agreed on in writing.</p>
+        <p>Priced individually, agreed in writing before we start. We build to the spec you approved, against the acceptance test we agreed on in writing.</p>
         <ul>
-          <li>50% deposit to begin</li>
-          <li>Balance due only when the fix passes</li>
+          <li>On your existing tech, or a machine we bring in</li>
+          <li>Verified against the acceptance test, with you</li>
           <li>Clear instruction so your team can run it</li>
           <li>No hourly billing. No surprise invoices.</li>
         </ul>
       </div>
       <div class="card">
-        <p class="tag">$300–$750 / month · Optional</p>
+        <p class="tag">ONGOING CARE — OPTIONAL</p>
         <p class="price">Ongoing Care</p>
         <p>After your fix lands, a retainer keeps it maintained, adjusted, and growing with
         your business — so the workaround pile never builds back up.</p>
@@ -383,8 +372,7 @@
     <p class="lede">That's our flagship engagement. Most businesses aren't behind because
     they're careless — <strong>they're behind because they were busy running the business.</strong>
     The diagnostic maps where you stand, and the fix brings you current, in place, without
-    ripping out what already works. Priced from the diagnostic findings — the laggards are
-    exactly who this is built for.</p>
+    ripping out what already works. Priced from your situation — the laggards are exactly who this is built for.</p>
     <div class="std">
       <div class="item"><h3>Where you stand, in writing</h3>
         <p>The diagnostic maps your tools, your gaps, and what “current” actually requires for
@@ -443,10 +431,8 @@
     cost you? What have you already tried? What does “fixed” look like? What must it work with?
     What is off-limits? Your words become the foundation the verified spec is built from.</p>
     <p class="lede">Send it to the <strong>Patch Diagnostics</strong> Facebook Page on Messenger,
-    or email it to <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a>. That's the
-    conversation that starts your $250 diagnostic — the full $250 is credited toward your fix if
-    you sign within 30 days.</p>
-    <div class="cta-row"><a class="btn" href="mailto:hero.ustree@gmail.com">Start yours — $250 flat</a></div>
+    or email it to <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a>. That's the conversation that starts your diagnostic. Pricing and terms are set from your situation — reach out and we'll discuss them plainly.</p>
+    <div class="cta-row"><a class="btn" href="mailto:hero.ustree@gmail.com">Start yours</a></div>
   </div>
 </section>
 
@@ -455,18 +441,12 @@
   <div class="wrap">
     <p class="kicker">Questions</p>
     <h2>Before you ask</h2>
-    <h3 style="margin-top:26px">Why flat price instead of hourly?</h3>
-    <p class="lede">Because you should know the number before the work starts, not after. The
-    diagnostic produces a stamped plan with a flat price and a pass/fail acceptance test. No
-    hourly billing, no surprise invoices — the price agreed in writing is the price.</p>
-    <h3>What do I actually get for the $250 diagnostic?</h3>
-    <p class="lede">A written findings report: what's actually wrong, what a fix requires, and a
-    stamped plan with a flat price and an acceptance test. If you sign for the fix within 30
-    days, the full $250 is credited toward it.</p>
-    <h3>When is the balance for a fix due?</h3>
-    <p class="lede">A Fix Sprint starts with a 50% deposit. The balance is due only when the fix
-    passes the acceptance test agreed in writing before work began — you verify it works the way
-    we said it would, then you pay the rest.</p>
+    <h3 style="margin-top:26px">How is an engagement priced?</h3>
+    <p class="lede">Individually. There is no standard price, because no two situations are the same — some clients run on the tech they already have; some have us bring in a machine. You state the problem, we talk, and pricing and terms are agreed in writing before work begins. No hourly billing, no surprise invoices.</p>
+    <h3>What do I actually get from a diagnostic?</h3>
+    <p class="lede">A written findings report: what's actually wrong, what a fix requires, and a stamped plan with an acceptance test. What the diagnostic costs is set by what it has to read — agreed with you before it starts.</p>
+    <h3>When do I pay?</h3>
+    <p class="lede">On the terms agreed for your engagement, in writing, before work began. Every engagement's pricing and terms are its own — set in the conversation that starts it, never sprung on you later.</p>
     <h3>What if you recommend a different approach than I described?</h3>
     <p class="lede">We lay out the reasoning in writing, in full, and you rule on each
     recommendation — accepted or declined. Declined stays declined. The build follows the
@@ -475,7 +455,7 @@
     <h3>What happens when I outgrow my build?</h3>
     <p class="lede">Your build covers exactly what the stamped scope says — that edge is
     deliberate, so the price and the promise stay exact. Outgrowing it is the next conversation:
-    a new diagnostic or an ongoing-care retainer ($300–$750/month) picks up from solid ground
+    a new diagnostic or an ongoing-care arrangement, priced individually, picks up from solid ground
     instead of a workaround pile.</p>
   </div>
 </section>
@@ -483,8 +463,7 @@
 <section>
   <div class="wrap">
     <h2>One conversation. You talk, we listen.</h2>
-    <p class="lede">The problem gets stated in your words — then we go to work. Start with the
-    diagnostic, and know the full price of the fix before anyone writes a line of it.</p>
+    <p class="lede">The problem gets stated in your words — then we go to work. Start with the conversation: the price of the fix is set with you, in writing, before anyone writes a line of it.</p>
     <p class="lede">Prefer email? <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a></p>
   </div>
 </section>
