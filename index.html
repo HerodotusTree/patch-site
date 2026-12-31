@@ -4,8 +4,8 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Patch! — Software problems, fixed in place. The portfolio of Herodotus Tree LLC: verified work, public proof, software fixed in place in Bedford, Texas." />
-<title>Patch! — Software problems, fixed in place.</title>
+<meta name="description" content="Patch! — Herodotus Tree LLC, Bedford, Texas. Deterministic verification and remainder-zero engineering, executed inside your perimeter: a certified conservation language, a zero-custody verification engine, and The Grading Desk." />
+<title>Patch! — Deterministic verification and remainder-zero engineering</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -38,7 +38,6 @@
   .wrap{width:min(1120px, 100% - 40px); margin-inline:auto}
   @media (max-width:560px){ .wrap{width:calc(100% - 32px)} }
   .mono{font-family:"IBM Plex Mono", ui-monospace, monospace}
-  .display{font-family:"Archivo", "IBM Plex Sans", sans-serif}
   h1,h2,h3{font-family:"Archivo",sans-serif; line-height:1.15; letter-spacing:-.01em}
   h2{font-size:clamp(28px,4vw,40px); margin:0 0 14px}
   h3{font-size:20px; margin:0 0 8px}
@@ -54,56 +53,54 @@
   .brand{display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--on-navy); min-height:44px}
   .brand strong{font-family:"Archivo",sans-serif; font-weight:900; font-size:21px}
   .brand span{font-size:12.5px; color:var(--on-navy-muted); display:block; line-height:1.25; margin-top:-3px}
-  .topbar nav{margin-left:auto; display:flex; align-items:center; gap:4px}
+  .topbar nav{margin-left:auto; display:flex; align-items:center; gap:4px; flex-wrap:wrap}
   .topbar nav a{color:var(--on-navy); text-decoration:none; font-size:14.5px; font-weight:600;
     padding:10px 12px; border-radius:8px; min-height:44px; display:inline-flex; align-items:center}
   .topbar nav a:hover{background:rgba(255,255,255,.08)}
   .topbar nav a.nav-cta{background:var(--gold-bright); color:#231a00; margin-left:6px}
-  @media (max-width:760px){ .topbar nav a:not(.nav-cta){display:none} }
+  @media (max-width:900px){ .topbar nav a:not(.nav-cta){display:none} }
   /* Hero */
   .hero{background:
       radial-gradient(720px 420px at 88% -10%, rgba(67,194,189,.16), transparent 60%),
       radial-gradient(620px 380px at -10% 110%, rgba(245,182,43,.12), transparent 55%),
       linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
     color:var(--on-navy); overflow:hidden; padding:64px 0 72px}
-  .hero h1{font-size:clamp(36px,5.4vw,58px); font-weight:900; margin:0 0 16px}
+  .hero h1{font-size:clamp(34px,5.2vw,56px); font-weight:900; margin:0 0 16px}
   .hero .loc{font-family:"IBM Plex Mono",monospace; font-size:13px; letter-spacing:.14em;
     text-transform:uppercase; color:var(--gold-bright); margin:0 0 14px}
-  .hero p{color:var(--on-navy-muted); max-width:62ch}
-  .hero ul{list-style:none; padding:0; margin:22px 0 0; display:flex; gap:22px; flex-wrap:wrap}
-  .hero ul li{font-weight:600; color:var(--on-navy)}
-  .hero ul li::before{content:"— "; color:var(--gold-bright)}
+  .hero p{color:var(--on-navy-muted); max-width:64ch; font-size:18px}
+  .hero p strong{color:var(--on-navy)}
+  /* Proof strip */
+  .strip{display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:8px}
+  @media (max-width:980px){ .strip{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .strip{grid-template-columns:1fr} }
+  .inv{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px; box-shadow:var(--shadow)}
+  .inv h3{font-size:18px}
+  .inv p{color:var(--muted); margin:0; font-size:15.5px}
+  .inv .n{font-family:"IBM Plex Mono",monospace; color:var(--gold-ink); font-size:13px;
+    letter-spacing:.12em; text-transform:uppercase; margin:0 0 8px}
   /* Cards / grids */
-  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:34px}
+  .cards{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:34px}
   @media (max-width:880px){ .cards{grid-template-columns:1fr} }
   .card{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
     padding:26px; box-shadow:var(--shadow)}
-  .card .price{font-family:"Archivo",sans-serif; font-weight:900; font-size:30px; margin:0 0 6px}
+  .card p{color:var(--muted); margin:0}
   .card .tag{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.12em;
-    text-transform:uppercase; color:var(--gold-ink)}
-  .card ul{margin:12px 0 0; padding-left:18px; color:var(--muted)}
+    text-transform:uppercase; color:var(--gold-ink); margin:0 0 8px}
   /* Numbers band */
   .band{background:linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%); color:var(--on-navy)}
   .band .kicker{color:var(--gold-bright)}
   .band .lede{color:var(--on-navy-muted)}
-  .stats{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:34px}
+  .stats{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:34px}
   @media (max-width:880px){ .stats{grid-template-columns:1fr} }
   .stat{background:var(--navy-card); border:1px solid rgba(245,182,43,.35); border-radius:var(--radius); padding:24px}
   .stat .num{font-family:"Archivo",sans-serif; font-weight:900; font-size:clamp(26px,3.4vw,36px);
     color:var(--gold-bright); line-height:1.1; margin:0 0 8px}
   .stat p{margin:0; color:var(--on-navy); font-weight:600}
   .stat .prov{margin-top:8px; font-weight:400; font-size:14.5px; color:var(--on-navy-muted)}
-  /* Case study */
-  .beats{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:30px}
-  @media (max-width:880px){ .beats{grid-template-columns:1fr} }
-  .beat{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
-  .beat .n{font-family:"IBM Plex Mono",monospace; color:var(--gold-ink); font-size:13px;
-    letter-spacing:.12em; text-transform:uppercase}
-  .beat p{color:var(--muted); margin:6px 0 0}
-  .tests{display:flex; gap:16px; flex-wrap:wrap; margin-top:22px}
-  .test{flex:1 1 180px; background:var(--surface-2); border-radius:var(--radius); padding:18px; text-align:center}
-  .test .num{font-family:"Archivo",sans-serif; font-weight:900; font-size:26px}
-  .test p{margin:4px 0 0; color:var(--muted); font-size:14.5px}
+  .band .ship{margin:26px 0 0; color:var(--on-navy); max-width:68ch}
+  .band .ship strong{color:var(--gold-bright)}
   /* Proof links */
   .proof{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:30px}
   @media (max-width:880px){ .proof{grid-template-columns:1fr} }
@@ -112,364 +109,299 @@
   .proof a:hover{border-color:var(--gold)}
   .proof .repo{font-family:"IBM Plex Mono",monospace; font-size:14px; color:var(--teal); word-break:break-all}
   .proof p{color:var(--muted); margin:8px 0 0}
-  .proof-note{margin:26px 0 0; color:var(--muted); font-size:16.5px; line-height:1.6; max-width:44em}
-  .proof-note a{color:var(--teal); font-weight:600; white-space:nowrap}
-  /* Standard */
-  .std{display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-top:30px}
-  @media (max-width:880px){ .std{grid-template-columns:1fr} }
-  .std .item{background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
-  .std .item p{color:var(--muted); margin:0}
-  .std .n{font-family:"IBM Plex Mono",monospace; color:var(--gold-ink)}
+  .note{margin:26px 0 0; color:var(--muted); font-size:15.5px; max-width:68ch}
   footer{background:var(--navy-deep); color:var(--on-navy-muted); padding:44px 0; font-size:15px}
   footer strong{color:var(--on-navy)}
   .cta-row{margin-top:26px}
   .btn{display:inline-block; background:var(--gold-bright); color:#231a00; font-weight:700;
     text-decoration:none; padding:13px 22px; border-radius:10px}
+  .intake{margin:22px 0 0; padding-left:20px; color:var(--muted); max-width:68ch}
+  .intake li{margin-bottom:8px}
+  .intake strong{color:var(--ink)}
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#top"><span><strong>Patch!</strong><span>a Herodotus Tree LLC business</span></span></a>
+    <a class="brand" href="#top"><span><strong>Patch!</strong><span>Herodotus Tree LLC · Bedford, Texas</span></span></a>
     <nav aria-label="Page sections">
-      <a href="#portfolio">Portfolio</a>
-      <a href="#record">The record</a>
-      <a href="#proof">Proof</a>
-      <a href="#how">How it works</a>
-      <a href="#faq">Questions</a>
-      <a class="nav-cta" href="#start">Start — state your problem</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#engine">Verification Engine</a>
+      <a href="#grading-desk">The Grading Desk</a>
+      <a href="#proof">Public Proof</a>
+      <a class="nav-cta" href="#engage">Engage</a>
     </nav>
   </div>
 </header>
 
-<!-- ================= HERO (existing copy, unchanged) ================= -->
+<!-- ================= HERO ================= -->
 <section class="hero" id="top" style="padding-top:0">
   <div class="wrap">
-    <p class="loc">Software studio · Bedford, Texas</p>
-    <h1>Patch! — Software problems, fixed in place.</h1>
-    <p>Your business runs on software and workarounds. When something breaks, bottlenecks, or was
-    never built right in the first place, Patch! fixes it — <strong style="color:var(--on-navy)">custom-built
-    to your specifications, priced individually and agreed in writing before work begins.</strong></p>
-    <ul>
-      <li>No hourly billing</li>
-      <li>No surprise invoices</li>
-      <li>Pricing and terms agreed in writing first</li>
-    </ul>
-    <p style="margin-top:26px">This page is also the portfolio. Everything claimed below is work on
-    record — built, tested, and verified. The proof is public where it can be.</p>
+    <p class="loc">Herodotus Tree LLC · Bedford, Texas</p>
+    <h1>Deterministic verification and remainder-zero engineering, executed inside your perimeter.</h1>
+    <p>Patch! builds and audits high-integrity software systems, data pipelines, and formal claims under a single conservation standard: <strong>nothing appears from nothing, nothing silently disappears, and every remainder is named and carried.</strong></p>
   </div>
 </section>
 
-<!-- ================= NUMBERS BAND (NEW) ================= -->
-<section class="band" id="record">
+<!-- ================= PROOF STRIP ================= -->
+<section style="padding-top:48px">
   <div class="wrap">
-    <p class="kicker">The record, in numbers</p>
+    <p class="kicker">The invariants</p>
+    <h2>Four properties. Every engagement.</h2>
+    <div class="strip">
+      <div class="inv">
+        <p class="n">Invariant 01</p>
+        <h3>Zero Custody</h3>
+        <p>The verification engine runs on your ground against your data. Nothing leaves your perimeter.</p>
+      </div>
+      <div class="inv">
+        <p class="n">Invariant 02</p>
+        <h3>Crossings, Not Licenses</h3>
+        <p>You purchase graded, reproducible work product with evidence receipts — never a software license or platform lock-in.</p>
+      </div>
+      <div class="inv">
+        <p class="n">Invariant 03</p>
+        <h3>Compile-Time Conservation</h3>
+        <p>Backed by Stereopleroomega (ΣΠΩ), a certified Rust-compiled language where programs that lose count do not compile.</p>
+      </div>
+      <div class="inv">
+        <p class="n">Invariant 04</p>
+        <h3>Direct Principal Execution</h3>
+        <p>Every engagement is scoped, priced, and executed directly with Damien Hall. No account managers, no hourly billing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ARCHITECTURE ================= -->
+<section id="architecture" style="background:var(--surface-2)">
+  <div class="wrap">
+    <p class="kicker">Architecture</p>
+    <h2>One stack, shown whole.</h2>
+    <p class="lede">A certified conservation language underneath a zero-custody verification
+    engine. A grading desk that audits formal claims against primary sources. An executed
+    corporate entity holding its own intellectual property. Each layer is finished work,
+    on record — not a roadmap.</p>
+    <div class="cards">
+      <div class="card">
+        <p class="tag">Layer 01 · Language</p>
+        <h3>Stereopleroomega (ΣΠΩ)</h3>
+        <p>A programming language whose checker refuses to compile a program that loses
+        count. Conservation is enforced by the compiler, not by convention.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Layer 02 · Engine</p>
+        <h3>The Verification Engine</h3>
+        <p>Runs inside the client's perimeter, against the client's data, and returns
+        graded crossings — reproducible work product with evidence receipts.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Layer 03 · Audit</p>
+        <h3>The Grading Desk</h3>
+        <p>Formal claims graded in two halves — derivation and naming — against the
+        standing record of primary sources, under three deterministic verdicts.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Layer 04 · Entity</p>
+        <h3>Herodotus Tree LLC</h3>
+        <p>A Texas limited liability company operating on executed instruments, holding
+        its core intellectual property directly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VERIFICATION ENGINE ================= -->
+<section id="engine">
+  <div class="wrap">
+    <p class="kicker">Verification Engine</p>
+    <h2>Operating rules.</h2>
+    <p class="lede">The engine's terms are structural, not negotiable copy. They are the
+    same for every client, and they are stated here in full.</p>
+    <div class="cards">
+      <div class="card">
+        <p class="tag">Rule 01</p>
+        <h3>Inside your perimeter</h3>
+        <p>The engine runs inside the client perimeter with zero data custody. Your
+        systems, your records, your ground — the work happens there, and the data
+        never leaves.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Rule 02</p>
+        <h3>Crossings, never the machine</h3>
+        <p>Clients buy graded crossings — verified work product with evidence receipts.
+        Never the engine itself, and never a license to it.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Rule 03</p>
+        <h3>Direct dealing</h3>
+        <p>Deals are direct with Damien Hall. No intermediaries, no resellers, no
+        account managers between you and the person who does the work.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Rule 04</p>
+        <h3>A bounded first engagement</h3>
+        <p>The first engagement is a 1% slice: one bounded crossing, graded end to end,
+        priced at <strong style="color:var(--ink)">$950–$1,500</strong> and agreed in
+        writing before work begins. The slice is the contract — what it proves, and
+        what it leaves named as remainder, decides the next step.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGMA-PI-OMEGA ================= -->
+<section style="background:var(--surface-2)">
+  <div class="wrap">
+    <p class="kicker">Artifact · Certified language</p>
+    <h2>Stereopleroomega (ΣΠΩ)</h2>
+    <p class="lede">A conservation programming language. It compiles to Rust, and its
+    checker mechanically enforces conservation at each instant — no silent drop,
+    remainder-zero accounting, gates, invariants, sealing — and preservation across
+    time: the floor never descends, and every remainder is carried forward. Certified
+    at its filed scopes on December 13, 2026. The specification, the compiler, and the
+    certification reports are public.</p>
+    <div class="proof">
+      <a href="https://github.com/HerodotusTree/stereopleroomega">
+        <h3>Read the language</h3>
+        <span class="repo">github.com/HerodotusTree/stereopleroomega</span>
+        <p>Spec, certified compiler, and certification reports — open to anyone who
+        wants to check the claim against the artifact.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THE GRADING DESK ================= -->
+<section id="grading-desk">
+  <div class="wrap">
+    <p class="kicker">The Grading Desk</p>
+    <h2>Graded against the standing record.</h2>
+    <p class="lede">A proof has two halves, and a checker only ever reads one of them.
+    The transport half asks whether the derivation follows. The naming half asks whether
+    the terms mean what the claim says they mean — whether each definition matches the
+    primary sources, or whether something is being carried by a label. The Grading Desk
+    audits both halves, term by term, against the standing record: the primary sources
+    themselves, never coverage about them.</p>
+    <div class="cards">
+      <div class="card">
+        <p class="tag">Verdict</p>
+        <h3>AGREE</h3>
+        <p>The claim matches the standing record at its stated scope — every term
+        traced, every hypothesis accounted for.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Verdict</p>
+        <h3>DIVERGES</h3>
+        <p>The claim departs from the record at a located point. The difference is
+        quoted from both sides and named — never smoothed over.</p>
+      </div>
+      <div class="card">
+        <p class="tag">Verdict</p>
+        <h3>GAP</h3>
+        <p>A link between the claim and the record cannot be closed from the material
+        available. The gap is filed by name, as a remainder — never filled in by
+        assumption and never graded on impression.</p>
+      </div>
+      <div class="card">
+        <p class="tag">The standard</p>
+        <h3>Primary sources only</h3>
+        <p>Every grade is rendered against definitions and statements as published in
+        the primary record. Secondary coverage, summaries, and reputation carry no
+        weight at the desk.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLIC PROOF ================= -->
+<section class="band" id="proof">
+  <div class="wrap">
+    <p class="kicker">Public proof</p>
     <h2>Counted, not claimed.</h2>
-    <p class="lede">Every figure below is a count from a filed record — a certification, a run log,
-    a test report. Nothing here is an estimate.</p>
+    <p class="lede">Every figure below is a count from a filed record — a certification,
+    a run log, a verification report. Nothing here is an estimate.</p>
     <div class="stats">
       <div class="stat">
         <p class="num">930,203 / 930,203</p>
         <p>eRASS1 X-ray sky records processed and certified exact.</p>
         <p class="prov">Sky-survey filing, certified complete — every row accounted for, remainder zero.</p>
       </div>
-      <!-- STANDING FLAG (Public-Piece Audit 2026-12-26, rec. 4): the WISE row-count below is a retroactive edge.
-           No future public WISE material may ever cite this catalog population. Do not add such a citation. -->
-      <div class="stat">
-        <p class="num">747,634,026</p>
-        <p>WISE survey rows filed intact under a conservation-checked pipeline.</p>
-        <p class="prov">Filed under the v3.2 run — the same discipline: nothing dropped, nothing invented.</p>
-      </div>
       <div class="stat">
         <p class="num">3,265 verified · 0 collisions</p>
         <p>Instances exactly verified in the plane-Jacobian research run — zero collisions, zero determinant mismatches.</p>
         <p class="prov">Rung 2, December 17, 2026: 500 of 500 combinations run, 103 distinct maps on record.</p>
       </div>
-      <div class="stat">
-        <p class="num">A language, certified</p>
-        <p>Stereopleroomega (ΣΠΩ) — a programming language where a program that loses count does not compile.</p>
-        <p class="prov">Certified at its filed scopes and public since December 13, 2026. Software sovereignty, demonstrated.</p>
-      </div>
     </div>
+    <p class="ship"><strong>Shipped and in use:</strong> Third Call — an alert system that
+    gets a designated caller's urgent signal through a silenced phone; built, shipped,
+    and in daily use by its user.</p>
   </div>
 </section>
 
-<!-- ================= HOW WE WORK (NEW — added by Damien's ruling 2026-12-17 17:27 CST) ================= -->
-<section id="how-we-work">
+<!-- ================= CORPORATE STANDING ================= -->
+<section>
   <div class="wrap">
-    <p class="kicker">Production</p>
-    <h2>How we work</h2>
-    <p class="lede">Every Patch! build runs on a production system directed by a person and
-    carried by AI agents under his command — one record, held whole, across every seat.
-    In the week of December 11–17, 2026, that system processed 1.1 billion tokens across
-    5,294 task agents. Counted from the ledger, not claimed.</p>
+    <p class="kicker">Corporate standing</p>
+    <h2>Executed, and holding its own property.</h2>
+    <p class="lede">Herodotus Tree LLC is a Texas limited liability company, formed
+    November 20, 2026, with its EIN issued November 24, 2026. It operates on an executed
+    Company Agreement and an executed IP Assignment, both signed December 30, 2026, and
+    it holds its core intellectual property directly. Patch! is its business face; every
+    engagement is with the company, and every dealing is direct with its principal.</p>
   </div>
 </section>
 
-<!-- ================= CASE STUDY (NEW) ================= -->
-<section id="portfolio">
+<!-- ================= NEO ================= -->
+<section style="background:var(--surface-2)">
   <div class="wrap">
-    <p class="kicker">Portfolio · Case study</p>
-    <h2>Urgent Alert — an app that gets through when a phone is silenced.</h2>
-    <p class="lede">One engagement, told the way every engagement here runs: the company, the
-    assignment, the time frame, and what was achieved in it.</p>
-    <div class="beats">
-      <div class="beat">
-        <p class="n">01 · The company</p>
-        <h3>Patch! — Herodotus Tree LLC</h3>
-        <p>Software development, fixed in place. This build was carried as a Patch! engagement,
-        pro bono, both platforms in scope.</p>
-      </div>
-      <div class="beat">
-        <p class="n">02 · The assignment</p>
-        <h3>Build the alert that silence can't stop</h3>
-        <p>An Android app that lets a designated caller's urgent signal break through a phone set
-        to silent — with plain-silent calls handled, repeated-call sequences counted, and a code
-        word that fires the alert.</p>
-      </div>
-      <div class="beat">
-        <p class="n">03 · The time frame</p>
-        <h3>December 14 → December 16, 2026</h3>
-        <p>Assignment given December 14. Live field test December 16 — and four fixes (Fix14
-        through Fix17) designed, built, and proven the same day as the test.</p>
-      </div>
-      <div class="beat">
-        <p class="n">04 · What was achieved</p>
-        <h3>A proven app in three days</h3>
-        <p>A working urgent-alert app: the alert heard through message notifications when the
-        texting protocol bypasses the call signal, the ping list verified on live texts, the
-        sequence reset proven on the device. Store build: <strong>Urgent Alert</strong>. Open
-        build: <strong>Third Call</strong>.</p>
-      </div>
-    </div>
-    <div class="tests">
-      <div class="test"><p class="num">58 / 58</p><p>core tests passing</p></div>
-      <div class="test"><p class="num">179 / 179</p><p>app tests passing</p></div>
-      <div class="test"><p class="num">40 / 40</p><p>twin-build tests passing</p></div>
-      <div class="test"><p class="num">3 days</p><p>assignment → proven app</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROOF LINKS (NEW) ================= -->
-<section id="proof" style="background:var(--surface-2)">
-  <div class="wrap">
-    <p class="kicker">Public proof</p>
-    <h2>Don't take the page's word. Read the work.</h2>
-    <p class="lede">The public record behind the numbers above. Source, certifications, and
-    reproducibility packets — open to anyone who wants to check.</p>
+    <p class="kicker">Reference · Not an offer</p>
+    <h2>NEO (No External Owner)</h2>
+    <p class="lede">A license-free public repository of documents, published as a gift:
+    no terms attached, nothing to buy, and no commercial funnel behind it. It is listed
+    here as a reference only — it is not a product, and it leads nowhere but to itself.</p>
     <div class="proof">
-      <a href="https://github.com/HerodotusTree/stereopleroomega">
-        <h3>Stereopleroomega (ΣΠΩ)</h3>
-        <span class="repo">github.com/HerodotusTree/stereopleroomega</span>
-        <p>The conservation programming language — spec, certified compiler, and the
-        certification reports, public since December 13, 2026.</p>
-      </a>
-      <a href="https://github.com/HerodotusTree/doorwatch">
-        <h3>DoorWatch</h3>
-        <span class="repo">github.com/HerodotusTree/doorwatch</span>
-        <p>A home attack observatory — decoy services that record every knock on a network's
-        door and turn it into a report and a blocklist.</p>
-      </a>
-      <a href="https://github.com/HerodotusTree/never-solve-twice">
-        <h3>Never Solve It Twice</h3>
-        <span class="repo">github.com/HerodotusTree/never-solve-twice</span>
-        <p>A solve → store → recall → verify → measure loop so a fixed failure stays fixed —
-        a ContextCon "Remember Everything" entry, with its run records on file.</p>
-      </a>
-      <a href="https://github.com/HerodotusTree/grove-coin-proof">
-        <h3>Grove — the reproducibility record</h3>
-        <span class="repo">github.com/HerodotusTree/grove-coin-proof</span>
-        <p>Design, frozen sources, certificate, and qualification results for a system built
-        with a door and a conservation law. The record is the exhibit; read it and judge.</p>
+      <a href="https://github.com/HerodotusTree/NEO">
+        <h3>NEO — the public documents</h3>
+        <span class="repo">github.com/HerodotusTree/NEO</span>
+        <p>Documents, published whole. Free to read, free to use, no terms.</p>
       </a>
     </div>
-    <p class="proof-note">Everything published there is free for an individual to use — take it, run it, build on it. The work of putting it to work is yours. If you'd rather we did it, or you're a business, reach out — <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a> — and pricing and terms are discussed individually.</p>
+    <p class="note">Diagnostic 001, for the record: this site's own launch fault — three
+    small faults in three different places, stacked behind one error page — was separated
+    and fixed in place in about 25 minutes. That is the shape of the work: find the actual
+    fault, fix it where it stands, verify the result.</p>
   </div>
 </section>
 
-<!-- ================= PRICING + HOW IT WORKS (existing copy, unchanged) ================= -->
-<section id="how">
+<!-- ================= ENGAGE ================= -->
+<section id="engage">
   <div class="wrap">
-    <p class="kicker">How it works</p>
-    <h2>Three steps. Price and terms in writing, before the work.</h2>
-    <p class="lede">One conversation starts it. You talk, we listen, and the problem gets stated
-    in your words — then we go to work.</p>
-    <div class="cards">
-      <div class="card">
-        <p class="tag">THE DIAGNOSTIC — FINDINGS IN WRITING</p>
-        <p class="price">The Diagnostic</p>
-        <p>You describe the problem in your own words. We study it, and you receive a written
-        findings report — what's actually wrong, what a fix requires, and a stamped plan.</p>
-        <ul>
-          <li>Written findings report</li>
-          <li>Price and terms for the fix, set for your situation</li>
-          <li>A pass/fail acceptance test, agreed in writing</li>
-          <li>Run on the tech you have, or a machine we bring in — your call, priced in</li>
-        </ul>
-      </div>
-      <div class="card">
-        <p class="tag">THE FIX — BUILT TO YOUR SPEC</p>
-        <p class="price">The Fix Sprint</p>
-        <p>Priced individually, agreed in writing before we start. We build to the spec you approved, against the acceptance test we agreed on in writing.</p>
-        <ul>
-          <li>On your existing tech, or a machine we bring in</li>
-          <li>Verified against the acceptance test, with you</li>
-          <li>Clear instruction so your team can run it</li>
-          <li>No hourly billing. No surprise invoices.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <p class="tag">ONGOING CARE — OPTIONAL</p>
-        <p class="price">Ongoing Care</p>
-        <p>After your fix lands, a retainer keeps it maintained, adjusted, and growing with
-        your business — so the workaround pile never builds back up.</p>
-        <ul>
-          <li>Maintenance and adjustments</li>
-          <li>Room to grow as you outgrow the first build</li>
-          <li>Cancel the retainer, keep the fix</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= THE STANDARD (existing copy, unchanged) ================= -->
-<section style="background:var(--surface-2)">
-  <div class="wrap">
-    <p class="kicker">The Patch! standard</p>
-    <h2>Built to your spec. Built properly. Yours to run.</h2>
-    <p class="lede">By stating your spec, you set the boundaries of your build. We make sure
-    what's inside them is built right — and we hold the door when you're ready to cross them.</p>
-    <div class="std">
-      <div class="item"><p class="n">01</p><h3>Built to your verified spec</h3>
-        <p>You describe what you're trying to accomplish. We read it, understand it, and if we
-        see a better way, we lay out the reasoning in writing — you rule. The build follows the
-        spec you approved, never just your first words.</p></div>
-      <div class="item"><p class="n">02</p><h3>Built properly</h3>
-        <p>Our build quality doesn't bend to a sloppy spec. If something in the plan would break
-        later, we say so before we build it — build quality is the builder's standard, and it
-        doesn't move.</p></div>
-      <div class="item"><p class="n">03</p><h3>You can run it</h3>
-        <p>Every fix ships with clear instruction for your team. We show you the leap is safe —
-        the landing is engineered — so the fix keeps working after we hand it back.</p></div>
-      <div class="item"><p class="n">04</p><h3>The edge is the edge</h3>
-        <p>Your build covers exactly what the stamped scope says. When you outgrow it — and
-        growing businesses do — that's the next conversation, and we'll be ready.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FLAGSHIP (existing copy, unchanged) ================= -->
-<section>
-  <div class="wrap">
-    <p class="kicker">Flagship engagement</p>
-    <h2>Fell behind on AI and modern tools?</h2>
-    <p class="lede">That's our flagship engagement. Most businesses aren't behind because
-    they're careless — <strong>they're behind because they were busy running the business.</strong>
-    The diagnostic maps where you stand, and the fix brings you current, in place, without
-    ripping out what already works. Priced from your situation — the laggards are exactly who this is built for.</p>
-    <div class="std">
-      <div class="item"><h3>Where you stand, in writing</h3>
-        <p>The diagnostic maps your tools, your gaps, and what “current” actually requires for
-        a business your size.</p></div>
-      <div class="item"><h3>Brought current, in place</h3>
-        <p>The fix upgrades what you run on — it doesn't rip out the systems your team already
-        knows.</p></div>
-      <div class="item"><h3>Your team can run it</h3>
-        <p>Every fix ships with clear instruction. New tools only help if the people touching
-        them every day can use them.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DIAGNOSTIC 001 (existing copy, unchanged) ================= -->
-<section style="background:var(--surface-2)">
-  <div class="wrap">
-    <p class="kicker">What a diagnostic looks like</p>
-    <h2>Diagnostic 001 — “The website is a 404.”</h2>
-    <p class="lede">A real case: this site's own launch, November 26, 2026. This is the shape of
-    every Patch! diagnostic — the symptom you see, the findings in writing, the fix in place,
-    and the result verified. Case 001 · patch.herodotustree.com · Patch!'s own site.</p>
-    <div class="beats">
-      <div class="beat"><p class="n">Symptom</p>
-        <p><strong>patch.herodotustree.com showed a parking page — “Site not configured” — and
-        then a plain 404.</strong> The site had been built, uploaded, and switched on. It still
-        wasn't live.</p></div>
-      <div class="beat"><p class="n">The fix — in place, nothing rebuilt</p>
-        <p>One specific DNS record for the subdomain, which outranks the wildcard. The domain
-        re-saved on the host. The file renamed to the exact name the host serves.</p></div>
-    </div>
-    <h3 style="margin-top:28px">Findings — three faults, each verified</h3>
-    <ol style="color:var(--muted); max-width:72ch">
-      <li><strong style="color:var(--ink)">A wildcard DNS record</strong> was answering for every
-      subdomain and sending them to the registrar's parking page, masking everything underneath it.</li>
-      <li><strong style="color:var(--ink)">The custom domain had never finished saving</strong> on
-      the host — the CNAME binding file it should have created was absent.</li>
-      <li><strong style="color:var(--ink)">The page file had been silently renamed</strong> during
-      download, so the homepage existed under a name the host does not serve. No index file, no homepage.</li>
-    </ol>
-    <p><span class="mono" style="color:var(--gold-ink)">≈ 25 min</span> — symptom → verified live.
-    <strong>Verified result:</strong> DNS confirmed at two public resolvers. Site answering on
-    http and https, correct page confirmed by title.</p>
-    <p style="max-width:72ch">The symptom said “the site is down.” The site was never down —
-    <strong>three small faults in three different places were stacked behind one error page.</strong>
-    A diagnostic is what separates them.</p>
-  </div>
-</section>
-
-<!-- ================= START / INTAKE (existing copy, condensed to the standing form) ================= -->
-<section id="start">
-  <div class="wrap">
-    <p class="kicker">Start</p>
+    <p class="kicker">Engage</p>
     <h2>State the problem in your own words.</h2>
-    <p class="lede">That's the whole intake. Six questions: What is the problem? What does it
-    cost you? What have you already tried? What does “fixed” look like? What must it work with?
-    What is off-limits? Your words become the foundation the verified spec is built from.</p>
-    <p class="lede">Send it to the <strong>Patch Diagnostics</strong> Facebook Page on Messenger,
-    or email it to <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a>. That's the conversation that starts your diagnostic. Pricing and terms are set from your situation — reach out and we'll discuss them plainly.</p>
+    <p class="lede">Intake is a plain-text email. Send three things:</p>
+    <ol class="intake">
+      <li><strong>The system</strong> — what it is, what it does, and what it is for.</li>
+      <li><strong>The problem</strong> — what is wrong, in your words: what breaks, what
+      leaks, what cannot be proven.</li>
+      <li><strong>The ground it runs on</strong> — where it lives, what it must keep
+      working with, and what is off-limits.</li>
+    </ol>
+    <p class="lede">Send it to <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a>.
+    You will deal directly with Damien Hall. Pricing and terms are set from your
+    situation and agreed in writing before work begins — the bounded first engagement
+    is the 1% slice described above.</p>
     <div class="cta-row"><a class="btn" href="mailto:hero.ustree@gmail.com">Start yours</a></div>
-  </div>
-</section>
-
-<!-- ================= FAQ (existing copy, unchanged) ================= -->
-<section id="faq" style="background:var(--surface-2)">
-  <div class="wrap">
-    <p class="kicker">Questions</p>
-    <h2>Before you ask</h2>
-    <h3 style="margin-top:26px">How is an engagement priced?</h3>
-    <p class="lede">Individually. There is no standard price, because no two situations are the same — some clients run on the tech they already have; some have us bring in a machine. You state the problem, we talk, and pricing and terms are agreed in writing before work begins. No hourly billing, no surprise invoices.</p>
-    <h3>What do I actually get from a diagnostic?</h3>
-    <p class="lede">A written findings report: what's actually wrong, what a fix requires, and a stamped plan with an acceptance test. What the diagnostic costs is set by what it has to read — agreed with you before it starts.</p>
-    <h3>When do I pay?</h3>
-    <p class="lede">On the terms agreed for your engagement, in writing, before work began. Every engagement's pricing and terms are its own — set in the conversation that starts it, never sprung on you later.</p>
-    <h3>What if you recommend a different approach than I described?</h3>
-    <p class="lede">We lay out the reasoning in writing, in full, and you rule on each
-    recommendation — accepted or declined. Declined stays declined. The build follows the
-    verified spec you approved, and our quality standard applies either way: if part of a plan
-    would break later, we tell you before we build it.</p>
-    <h3>What happens when I outgrow my build?</h3>
-    <p class="lede">Your build covers exactly what the stamped scope says — that edge is
-    deliberate, so the price and the promise stay exact. Outgrowing it is the next conversation:
-    a new diagnostic or an ongoing-care arrangement, priced individually, picks up from solid ground
-    instead of a workaround pile.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>One conversation. You talk, we listen.</h2>
-    <p class="lede">The problem gets stated in your words — then we go to work. Start with the conversation: the price of the fix is set with you, in writing, before anyone writes a line of it.</p>
-    <p class="lede">Prefer email? <a href="mailto:hero.ustree@gmail.com">hero.ustree@gmail.com</a></p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p><strong>Patch!</strong> — a Herodotus Tree LLC business · Bedford, Texas</p>
-    <p>Software problems, fixed in place. Portfolio figures are counts from filed records;
-    public proof is linked above.</p>
+    <p><strong>Patch!</strong> — Herodotus Tree LLC · Bedford, Texas</p>
+    <p>Deterministic verification and remainder-zero engineering, executed inside your
+    perimeter. Figures on this page are counts from filed records; public proof is
+    linked above.</p>
   </div>
 </footer>
 
